@@ -1,0 +1,13 @@
+# Python chache and virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+#keys, encrypted files, logs, and test outputs
+*.key
+*.enc
+*.log
+results.txt
+udpresults.txt
+*decrypted*.txt

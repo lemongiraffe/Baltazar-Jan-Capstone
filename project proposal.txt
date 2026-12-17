@@ -1,0 +1,33 @@
+﻿Jan’s Python Toolkit
+Individual project by Jan baltazar
+
+
+As an Individual project, I was solely responsible for:
+* Designing and writing all three modules and integrating them into toolkit.py
+* Testing valid and error-handling cases inside my Kali Linux VM
+* Managing the private GitHub repository, documentation, and presentation.
+
+
+The Categories I selected were:
+* Category 1: Reconnaissance and Scanning
+* Category 3: Monitoring and Defense
+* Category 4: Cryptography and Obfuscation
+
+
+In the toolkit there are three tools in total:
+* Tool 1 is a TCP/UDP port scanner that scans the selected port on a specified IP. The scan is then saved into a file with a filename of your choosing (e.g, results.txt)
+* Tool 2 is a port auditor that takes the saved scan output file and compares open ports to the allowed ports specified by the user. You can then save the audit as a log file with timestamps. It will also flag any high risk ports as well.
+* Tool 3 is a Fernet encryptor/decryptor that generates a key and lets your encrypt/decrypt the audit file.
+All three tools are integrated into one script (toolkit.py) imported as modules.
+
+
+The toolkit will require the following libraries and external applications:
+* Nmap which is preinstalled on Kali Linux.
+* Cryptography which is the only third party library needed.
+* Standard Python Libraries including:
+   * Subprocess
+   * Ipaddress
+   * Datetime
+
+
+The project will be structured into one folder with a subfolder for the modules. The Main folder will have the toolkit.py along with the requirements.txt, README.md, .gitignore, as well as the modules subfolder where the modules will be stored along with with a blank __init__.py file.
